@@ -44,3 +44,29 @@ button:hover {
 #bio{
     font-size: 20px;
 }
+
+/* Beautiful quick-revision / short-note cards */
+.short-notes {
+  max-width: 900px; margin: 34px auto 24px; padding: 22px;
+  border: 1px solid #dbeafe; border-radius: 22px;
+  background: linear-gradient(145deg, #f8fbff, #eef6ff);
+  box-shadow: 0 10px 28px rgba(30, 64, 175, .08);
+  text-align: left;
+}
+.short-notes-heading { text-align: left; margin-bottom: 18px; }
+.short-notes-heading span { color: #2563eb; font-size: 12px; font-weight: 800; letter-spacing: 1.5px; }
+.short-notes-heading h2 { color: #172554; font-size: 25px; margin: 7px 0; }
+.short-notes-heading p { color: #64748b; font-size: 15px; margin: 0; }
+.note-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 13px; }
+.note-card { padding: 16px; border-radius: 16px; border: 1px solid rgba(148,163,184,.22); background: #fff; box-shadow: 0 4px 12px rgba(15,23,42,.04); }
+.note-card h3 { margin: 0 0 9px; color: #1e293b; font-size: 17px; }
+.note-card p { margin: 0 0 8px; color: #334155; font-size: 15px; line-height: 1.65; }
+.note-card small { color: #475569; font-size: 13px; }
+.note-blue { border-top: 4px solid #3b82f6; }
+.note-purple { border-top: 4px solid #8b5cf6; }
+.note-green { border-top: 4px solid #10b981; }
+.note-orange { border-top: 4px solid #f59e0b; }
+.note-pink { border-top: 4px solid #ec4899; }
+.note-teal { border-top: 4px solid #14b8a6; }
+.note-footer { margin: 17px 0 0; padding: 12px 14px; border-radius: 12px; background: #fff7d6; color: #854d0e; font-size: 14px !important; }
+@media (max-width: 480px) { .short-notes { padding: 15px; margin: 24px 8px; } .short-notes-heading h2 { font-size: 21px; } .note-grid { grid-template-columns: 1fr; } }
