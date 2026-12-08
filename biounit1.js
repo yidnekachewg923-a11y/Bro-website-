@@ -128,6 +128,18 @@ function Bunit1(){
     <p><b>Thermometer</b> is an instrument used to measure the temperature of substances</p>
     <p>Thermometer ማለት የ አንድን ነገር ሙቀት የምንለካበት መሳርያ ነው</p>
     <p><b>እና unit one ከዚህ በላይ መሄድ አልፊልግም እና ብዙ የዘለልኩት ነገር አለ እና አንተ እነሱን በደንብ አንብብ ከዚህ  በመቀጠል ጥያቄ እንሰራለን እና በጌታ በደንብ አንብብ</b></p>
+<section class="short-notes">
+  <div class="short-notes-heading"><span>QUICK REVISION</span><h2>Unit 1 — Short Notes</h2><p>Read these key points before taking the test.</p></div>
+  <div class="note-grid">
+    <article class="note-card note-blue"><h3>🧬 Biology</h3><p>Biology is the branch of natural science that studies living things.</p><small><b>Bios</b> = life · <b>Logos</b> = study</small></article>
+    <article class="note-card note-purple"><h3>🔬 Scientific method</h3><p>Observation → Asking questions → Forming a hypothesis → Testing the hypothesis → Conclusion.</p></article>
+    <article class="note-card note-green"><h3>🔎 Hand lens</h3><p>A hand lens magnifies objects so we can see them more clearly.</p></article>
+    <article class="note-card note-orange"><h3>🔬 Microscopes</h3><p>A microscope helps us observe objects too small to see clearly with the naked eye. Main types: light and electron microscopes.</p></article>
+    <article class="note-card note-pink"><h3>🧪 Laboratory tools</h3><p><b>Autoclave:</b> sterilizes materials. <b>Incubator:</b> maintains suitable conditions for microorganism growth.</p></article>
+    <article class="note-card note-teal"><h3>🌡️ Measuring tools</h3><p><b>pH meter:</b> measures acidity/basicity. <b>Thermometer:</b> measures temperature.</p></article>
+  </div>
+  <p class="note-footer">⭐ Remember: revise the full lesson too; this box is a quick summary.</p>
+</section>
 </div>
 <button onclick="bunit1()">Unit one Test</button>
   `;

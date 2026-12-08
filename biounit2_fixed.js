@@ -65,6 +65,18 @@ function Bunit2(){
         <li><b>To try to understand how life originated</b>- ye hiywot meneshan lemawok nw</li>
         </ol>
         <h1>እንዳይ በዛ እስካሁን በተማርከው ላይ quiz ልፈትንክ እና መልሱን  ስትጫን ትክክል ውይም ትክክል እንዳልሆንክ እዛው ይነግርካል እና ከመመለስህ በፈት በደንብ አሰላስል</h1>
+        <section class="short-notes">
+          <div class="short-notes-heading"><span>QUICK REVISION</span><h2>Unit 2 — Short Notes</h2><p>Characteristics of living things and classification.</p></div>
+          <div class="note-grid">
+            <article class="note-card note-blue"><h3>🧫 Cells</h3><p>Living things are made of one or more cells. <b>Unicellular</b> = one cell; <b>multicellular</b> = many cells.</p></article>
+            <article class="note-card note-purple"><h3>⚡ Energy</h3><p>Living things need energy. <b>Autotrophs</b> make their own food; <b>heterotrophs</b> get food by consuming other organisms.</p></article>
+            <article class="note-card note-green"><h3>🌱 Life processes</h3><p>Living things respond to stimuli, grow, reproduce and excrete. They also use energy.</p></article>
+            <article class="note-card note-orange"><h3>⚖️ Homeostasis</h3><p>Homeostasis means maintaining a stable internal condition.</p></article>
+            <article class="note-card note-pink"><h3>🗂️ Classification</h3><p>Classification groups organisms by similarities. <b>Taxonomy</b> is the science of identifying, naming and classifying organisms.</p></article>
+            <article class="note-card note-teal"><h3>🎯 Why classify?</h3><p>It makes the study of organisms simpler, brings order and helps us understand life and relationships.</p></article>
+          </div>
+          <p class="note-footer">⭐ Remember the difference between unicellular and multicellular organisms.</p>
+        </section>
         <button onclick="bquiz()">quiz</button>
   `;
 }
@@ -622,6 +634,18 @@ function bu1p2(){
     <p><b>4. Autotrophs and heterotrophs</b></p>
     <p><b>5. Known as decomposers</b></p>
     <h1> Ke beza Endat resa Est yetemarnewun quiz</h1>
+    <section class="short-notes">
+      <div class="short-notes-heading"><span>QUICK REVISION</span><h2>Taxonomy — Short Notes</h2><p>Important terms and classification facts.</p></div>
+      <div class="note-grid">
+        <article class="note-card note-blue"><h3>👨‍🔬 Carolus Linnaeus</h3><p>Known as the father of taxonomy; introduced the taxonomic hierarchy.</p></article>
+        <article class="note-card note-purple"><h3>📚 Taxonomic hierarchy</h3><p>Kingdom → Phylum → Class → Order → Family → Genus → Species.</p></article>
+        <article class="note-card note-green"><h3>🔬 Cell types</h3><p><b>Eukaryotic:</b> cells have a nucleus. <b>Prokaryotic:</b> cells do not have a nucleus.</p></article>
+        <article class="note-card note-orange"><h3>🧾 Scientific names</h3><p>Two names are used: Genus first (capital letter), then species (lowercase). Example in the lesson: <i>Homo sapiens</i>.</p></article>
+        <article class="note-card note-pink"><h3>🦠 Kingdom Monera</h3><p>Includes Eubacteria and Archaebacteria. Monera are prokaryotic and unicellular.</p></article>
+        <article class="note-card note-teal"><h3>🧫 Bacterial shapes</h3><p><b>Cocci:</b> spherical. <b>Bacilli:</b> rod-shaped. <b>Spirillum:</b> spiral-shaped.</p></article>
+      </div>
+      <p class="note-footer">⭐ Learn the hierarchy in order; it is highlighted in your lesson.</p>
+    </section>
     <button onclick="bq2()">quiz</button>
     
  
